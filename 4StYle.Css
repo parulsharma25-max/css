@@ -1,0 +1,101 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f3f6fa;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  background-color: #1e90ff;
+  color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+h2 {
+  text-align: center;
+  color: #1e90ff;
+  margin-top: 30px;
+}
+
+
+ul, ol {
+  list-style: none;
+  padding: 0;
+  margin: 30px auto;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+
+li {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+li h3 {
+  color: #0077cc;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+
+li p {
+  line-height: 6;
+  font-size: 15px;
+}
+
+
+nav {
+  background-color: #0077cc;
+  padding: 10px ;
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  margin-top: 70px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul li a {
+  color:violet;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: blueviolet;
+}
+
+
+@media (max-width: 600px) {
+  h1, h2 {
+    font-size: 20px;
+  }
+  li {
+    padding: 15px;
+  }
+}
